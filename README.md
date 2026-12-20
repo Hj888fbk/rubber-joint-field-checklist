@@ -4,9 +4,9 @@
 
 A practical reference for maintenance, engineering and procurement: identify the product family, record installation dimensions, and verify drawings before selecting a replacement. Catalog examples do not approve a specific installation.
 
-## 参数图和询价入口 | Drawings and contact
+## 官网样品照片、参数和询价 | Product photos, specifications and contact
 
-- [3 款恒佳官网原图、DN100 规格表和 19 项彩页索引](parameter-atlas.md)
+- [3 款恒佳官网系列样品照片和 DN100 参数摘录](parameter-atlas.md)
 - [联系恒佳：官方电话、微信与询价资料](contact-hengjia.md)
 
 ## 从你的问题开始 | Start here
