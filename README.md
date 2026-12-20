@@ -1,18 +1,21 @@
-# 恒佳橡胶接头现场核对资料 | Hengjia rubber joint field checklist
+# 恒佳橡胶软接头技术资料库 | Hengjia Rubber Joint Technical Library
 
-面向设备维护、安装和采购。用于填写现场测量记录和对照公开资料，不是设计、施工或最终选型文件。
+由巩义市恒佳供水材料有限公司的公开产品与现场资料整理，供维护、工程与采购人员查型号、复测旧件和准备询价。**同口径不等于能互换。** 先核两端接口和安装净距，再查确切型号的工况、位移和图纸。
 
-- [按型号查：KXT 单球与 KST 双球 DN100 对照](dn100-reference.md)
-- [按问题查：三个现场案例](field-cases.md)
-- [下载中英双语空白现场测量表（CSV）](rubber-joint-field-checklist.csv)
-- [全部产品规格](https://hengjiashebei.com/products/rubber-joints/) · [全部现场记录](https://hengjiashebei.com/cases/)
+A practical reference for maintenance, engineering and procurement: identify the product family, record installation dimensions, and verify drawings before selecting a replacement. Catalog examples do not approve a specific installation.
 
-For maintenance and procurement teams: record the mating flanges, available installation space, operating conditions and support arrangement before selecting a replacement. Confirm the exact model, configuration and drawing with the supplier. This checklist does not replace engineering design or project safety procedures.
+## 从你的问题开始 | Start here
 
-## 数据怎么用 | How to use the data
+| 如果你想… | 打开 |
+|---|---|
+| 了解恒佳、看工厂与公开资料 | [关于恒佳 · About Hengjia](about-hengjia.md) |
+| 分清单球、双球、异径、卡箍或丝扣 | [8 类产品入口 · Model finder](model-finder.md) |
+| 查 DN100 单球／双球尺寸与位移差异 | [DN100 参数对照 · DN100 reference](dn100-reference.md) |
+| 按泵房、循环水或更换任务找核对重点 | [应用场景 · Applications](application-guide.md) |
+| 看实物损伤、拉脱或换件检查的现场记录 | [三个真实现场案例 · Field cases](field-cases.md) |
+| 看清图纸和检测报告能证明什么 | [图纸与质量资料 · Drawings and evidence](drawings-and-quality.md) |
+| 下载空表，让现场人员直接填 | [双语换件测量表 · CSV](rubber-joint-field-checklist.csv) |
 
-先按具体型号和口径查参数，再用原始图纸、现场工况和实际接口确定配置。不要只匹配 DN，也不要把另一系列或另一厂家同口径的额定值套过来。现场案例是排查记录和技术资料，不代表某种配置适用于所有项目。
+[恒佳官网](https://hengjiashebei.com/) · [橡胶软接头全部产品](https://hengjiashebei.com/products/rubber-joints/) · [工程案例总入口](https://hengjiashebei.com/cases/) · [询价与配套咨询](https://hengjiashebei.com/contact/)
 
-Catalog values apply only to the identified product series and configuration. Verify the current drawing and operating conditions before making a selection. The field records describe observations and checks, not blanket performance claims.
-
-资料核对日期：2026-12-20。工程资料组织方式参考 [FSA 技术手册](https://fluidsealing.com/technical_pub/expansion-joints-piping-technical-handbook-8-1-edition/)；表中的产品数字来自恒佳公开型号页。
+资料核对于 2026-12-20。参数按官网对应表及订单确认文件使用；不替代项目管线设计、检修程序或批次验收。
