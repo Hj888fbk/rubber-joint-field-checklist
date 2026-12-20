@@ -1,6 +1,6 @@
-# 恒佳型号参数图与彩页索引 | Parameter cards and catalog index
+# 恒佳产品原图、规格与彩页索引 | Product photos and catalog index
 
-本页把型号、结构示意和可复制的文字参数分开标清。下面三张**参数卡由恒佳官网对应型号规格表的 DN100 行制作**，图形是长度测量示意，不是完整生产图、验收图或装配指令。旧彩页只做分类索引，存在冲突或版本不明的整图不公开。
+本页并列展示**恒佳官网各系列的原有样品图**和对应产品页的 **DN100 表格摘录**。照片只用来辨识系列，不证明照片里的实物就是 DN100，不从照片标注尺寸。型号与版本可确认的工厂尺寸图，以对应订单图纸为准；旧彩页只做分类索引，存在冲突或版本不明的整图不公开。
 
 | 型号与出处 | DN | 长度 L mm | 轴向伸长 mm | 轴向压缩 mm | 横向位移 mm |
 |---|---:|---|---:|---:|---:|
@@ -10,19 +10,19 @@
 
 ## KXT 单球体 · DN100
 
-![KXT DN100；L 130 / 135 / 150 mm；轴向伸长 10 mm，压缩 19 mm，横向 13 mm](kxt-dn100.svg)
+![恒佳官网 KXT 单球体 系列样品原图；照片不标具体口径](https://hengjiashebei.com/wp-content/uploads/2026/08/13-kxt-single-transparent-v147.webp)
 
 [官网完整型号表](https://hengjiashebei.com/products/rubber-joints/kxt-single/)。
 
 ## KST 双球体 · DN100
 
-![KST DN100；L 225 mm；轴向伸长 35 mm，压缩 50 mm，横向 40 mm](kst-dn100.svg)
+![恒佳官网 KST 双球体 系列样品原图；照片不标具体口径](https://hengjiashebei.com/wp-content/uploads/2026/08/15-kst-double-transparent-v147.webp)
 
 [官网完整型号表](https://hengjiashebei.com/products/rubber-joints/kst-double/)。
 
 ## KKT 卡箍式 · DN100
 
-![KKT DN100；L 180 mm；轴向伸长 10 mm，压缩 19 mm，横向 13 mm](kkt-dn100.svg)
+![恒佳官网 KKT 卡箍式 系列样品原图；照片不标具体口径](https://hengjiashebei.com/wp-content/uploads/2026/08/21-kkt-clamp-transparent-v147.webp)
 
 [官网完整型号表](https://hengjiashebei.com/products/rubber-joints/kkt-clamp/)。
 

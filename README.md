@@ -6,7 +6,7 @@ A practical reference for maintenance, engineering and procurement: identify the
 
 ## 参数图和询价入口 | Drawings and contact
 
-- [3 张 DN100 参数卡、文字规格表和 19 项彩页主题索引](parameter-atlas.md)
+- [3 款恒佳官网原图、DN100 规格表和 19 项彩页索引](parameter-atlas.md)
 - [联系恒佳：官方电话、微信与询价资料](contact-hengjia.md)
 
 ## 从你的问题开始 | Start here
