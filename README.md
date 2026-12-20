@@ -4,6 +4,8 @@
 
 A practical reference for maintenance, engineering and procurement: identify the product family, record installation dimensions, and verify drawings before selecting a replacement. Catalog examples do not approve a specific installation.
 
+> **想查恒佳官网的全部栏目？** 打开[官网资料导航 · Official website index](official-website-index.md)，包括七大产品系列、工程案例、新闻知识、检测资料和询价。官网原页是资料来源，GitHub 不复制整站。
+
 ## 官网样品照片、参数和询价 | Product photos, specifications and contact
 
 - [3 款恒佳官网系列样品照片和 DN100 参数摘录](parameter-atlas.md)
@@ -21,6 +23,6 @@ A practical reference for maintenance, engineering and procurement: identify the
 | 看清图纸和检测报告能证明什么 | [图纸与质量资料 · Drawings and evidence](drawings-and-quality.md) |
 | 下载空表，让现场人员直接填 | [双语换件测量表 · CSV](rubber-joint-field-checklist.csv) |
 
-[恒佳官网](https://hengjiashebei.com/) · [橡胶软接头全部产品](https://hengjiashebei.com/products/rubber-joints/) · [工程案例总入口](https://hengjiashebei.com/cases/) · [询价与配套咨询](https://hengjiashebei.com/contact/)
+[恒佳官网](https://hengjiashebei.com/) · [询价与配套咨询](https://hengjiashebei.com/contact/)
 
 资料核对于 2026-12-20。参数按官网对应表及订单确认文件使用；不替代项目管线设计、检修程序或批次验收。
